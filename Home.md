@@ -1,4 +1,4 @@
-Praktyczny projekt, który nazwałem CMSShop.
+# Praktyczny projekt, który nazwałem CMSShop.
 
 Projekt ten łączy w sobie funkcjonalność CMSa – systemu do zarządzania treścią oraz funkcjonalność sklepu internetowego. Wszystko to jest zrealizowane w jednym projekcie. Zawartość kursu mogła by być wykorzystana w kilku osobnych kursach takich jak: asp.net  mvc,  bootstrap, adminLte, cms, sklep. Całość stanowi jeden duży praktyczny projekt, który musi być realizowany zgodnie z kolejnością nagranych odcinków i który został podzielony na mniejsze moduły funkcjonalne takie jak:
 Moduły funkcjonalne kursu:
@@ -11,7 +11,7 @@ Moduły funkcjonalne kursu:
     rejestracja, logowanie, role – (przewidywany czas (5-6h)) CMSShop moduł 6
     zamowienia, template adminLTE – (przewidywany czas (5-6h)) CMSShop moduł 7
 
-W projekcie zostały wykorzystane technologie:
+## W projekcie zostały wykorzystane technologie:
 
 – ASP.NET MVC
 – Entity Framework
@@ -25,4 +25,4 @@ W projekcie zostały wykorzystane technologie:
 – GIT
 – CKEditor, Roxy File Manager, Drag And Drop – i inne …
 
-dev-hobby.pl
+[www.dev-hobby.pl](www.dev-hobby.pl)
