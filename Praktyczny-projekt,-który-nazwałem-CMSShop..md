@@ -24,3 +24,5 @@ W projekcie zostały wykorzystane technologie:
 – AdminLTE
 – GIT
 – CKEditor, Roxy File Manager, Drag And Drop – i inne …
+
+[www.dev-hobby.pl](www.dev-hobby.pl)
